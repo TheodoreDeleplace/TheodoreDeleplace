@@ -1,0 +1,10 @@
+title: "Théodore Deleplace"
+description: "Artiste plasticien – portfolio, résidences, projets."
+theme: minima
+
+# Infos pour le site
+url: "https://ton-username.github.io"
+baseurl: ""
+
+# Options
+markdown: kramdown
